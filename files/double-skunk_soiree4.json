@@ -1,0 +1,345 @@
+﻿{
+  "ligue": "Ligue de Crible Double-SKUNK",
+  "fondee": "1967-11-05",
+  "soireeNum": "4",
+  "soireeVie": "717",
+  "saison": "26-27",
+  "date": "2026-11-27",
+  "endroit": "Line et Frank",
+  "evenements": [
+    "Marlène main de 20",
+    "Josée main de 21",
+    "Jocelyne main de 21"
+  ],
+  "prochaineRencontre": {
+    "chez": "Josée",
+    "date": "2026-12-11"
+  },
+  "exportedAt": "2026-11-28T03:25:26.877Z",
+  "presence": [
+    {
+      "nom": "Charles",
+      "numero": "14"
+    },
+    {
+      "nom": "Fernand",
+      "numero": "1"
+    },
+    {
+      "nom": "Frank",
+      "numero": "15"
+    },
+    {
+      "nom": "Jocelyne",
+      "numero": "4"
+    },
+    {
+      "nom": "Josée",
+      "numero": "8"
+    },
+    {
+      "nom": "Line",
+      "numero": "11"
+    },
+    {
+      "nom": "Louise",
+      "numero": "10"
+    },
+    {
+      "nom": "Manon",
+      "numero": "16"
+    },
+    {
+      "nom": "Marc-André",
+      "numero": "9"
+    },
+    {
+      "nom": "Marlène",
+      "numero": "6"
+    },
+    {
+      "nom": "Normand",
+      "numero": "2"
+    },
+    {
+      "nom": "René",
+      "numero": "7"
+    },
+    {
+      "nom": "Sylvie",
+      "numero": "13"
+    }
+  ],
+  "parties": [
+    {
+      "na": "Fernand",
+      "nb": "Normand",
+      "pts1": "100",
+      "pts2": "121",
+      "nc": "Jocelyne",
+      "nd": "Marlène",
+      "numero": 1
+    },
+    {
+      "na": "René",
+      "nb": "Josée",
+      "pts1": "116",
+      "pts2": "121",
+      "nc": "Marc-André",
+      "nd": "Louise",
+      "numero": 2
+    },
+    {
+      "na": "Line",
+      "nb": "Sylvie",
+      "pts1": "121",
+      "pts2": "110",
+      "nc": "Charles",
+      "nd": "Frank",
+      "numero": 3
+    },
+    {
+      "na": "Manon",
+      "nb": "Sylvie",
+      "pts1": "121",
+      "pts2": "102",
+      "nc": "Charles",
+      "nd": "Line",
+      "numero": 4
+    },
+    {
+      "na": "Frank",
+      "nb": "Jocelyne",
+      "pts1": "121",
+      "pts2": "108",
+      "nc": "Fernand",
+      "nd": "Marlène",
+      "numero": 5
+    },
+    {
+      "na": "Normand",
+      "nb": "Louise",
+      "pts1": "115",
+      "pts2": "121",
+      "nc": "René",
+      "nd": "Marc-André",
+      "numero": 6
+    },
+    {
+      "na": "Josée",
+      "nb": "Frank",
+      "pts1": "91",
+      "pts2": "121",
+      "nc": "Jocelyne",
+      "nd": "Marlène",
+      "numero": 7
+    },
+    {
+      "na": "Fernand",
+      "nb": "René",
+      "pts1": "81",
+      "pts2": "121",
+      "nc": "Marc-André",
+      "nd": "Normand",
+      "numero": 8
+    },
+    {
+      "na": "Louise",
+      "nb": "Manon",
+      "pts1": "110",
+      "pts2": "121",
+      "nc": "Sylvie",
+      "nd": "Line",
+      "numero": 9
+    },
+    {
+      "na": "Charles",
+      "nb": "Marlène",
+      "pts1": "119",
+      "pts2": "121",
+      "nc": "Josée",
+      "nd": "Jocelyne",
+      "numero": 10
+    },
+    {
+      "na": "Frank",
+      "nb": "Normand",
+      "pts1": "87",
+      "pts2": "121",
+      "nc": "René",
+      "nd": "Marc-André",
+      "numero": 11
+    },
+    {
+      "na": "Fernand",
+      "nb": "Line",
+      "pts1": "85",
+      "pts2": "121",
+      "nc": "Sylvie",
+      "nd": "Louise",
+      "numero": 12
+    },
+    {
+      "na": "Manon",
+      "nb": "René",
+      "pts1": "121",
+      "pts2": "96",
+      "nc": "Normand",
+      "nd": "Marc-André",
+      "numero": 13
+    },
+    {
+      "na": "Frank",
+      "nb": "Josée",
+      "pts1": "121",
+      "pts2": "119",
+      "nc": "Jocelyne",
+      "nd": "Marlène",
+      "numero": 14
+    },
+    {
+      "na": "Charles",
+      "nb": "Louise",
+      "pts1": "104",
+      "pts2": "121",
+      "nc": "Fernand",
+      "nd": "Sylvie",
+      "numero": 15
+    },
+    {
+      "na": "Line",
+      "nb": "Manon",
+      "pts1": "82",
+      "pts2": "121",
+      "nc": "Marc-André",
+      "nd": "René",
+      "numero": 16
+    },
+    {
+      "na": "Normand",
+      "nb": "Frank",
+      "pts1": "95",
+      "pts2": "121",
+      "nc": "Josée",
+      "nd": "Marlène",
+      "numero": 17
+    },
+    {
+      "na": "Jocelyne",
+      "nb": "Fernand",
+      "pts1": "121",
+      "pts2": "85",
+      "nc": "Sylvie",
+      "nd": "Charles",
+      "numero": 18
+    },
+    {
+      "na": "Louise",
+      "nb": "Marc-André",
+      "pts1": "121",
+      "pts2": "103",
+      "nc": "René",
+      "nd": "Manon",
+      "numero": 19
+    },
+    {
+      "na": "Line",
+      "nb": "Marlène",
+      "pts1": "92",
+      "pts2": "121",
+      "nc": "Josée",
+      "nd": "Normand",
+      "numero": 20
+    },
+    {
+      "na": "Frank",
+      "nb": "Jocelyne",
+      "pts1": "121",
+      "pts2": "107",
+      "nc": "Charles",
+      "nd": "Fernand",
+      "numero": 21
+    },
+    {
+      "na": "Sylvie",
+      "nb": "Louise",
+      "pts1": "120",
+      "pts2": "121",
+      "nc": "Marc-André",
+      "nd": "René",
+      "numero": 22
+    },
+    {
+      "na": "Manon",
+      "nb": "Normand",
+      "pts1": "121",
+      "pts2": "83",
+      "nc": "Line",
+      "nd": "Josée",
+      "numero": 23
+    },
+    {
+      "na": "Marlène",
+      "nb": "Frank",
+      "pts1": "121",
+      "pts2": "100",
+      "nc": "Charles",
+      "nd": "Jocelyne",
+      "numero": 24
+    },
+    {
+      "na": "Fernand",
+      "nb": "Marlène",
+      "pts1": "112",
+      "pts2": "121",
+      "nc": "Frank",
+      "nd": "Charles",
+      "numero": 25
+    },
+    {
+      "na": "Jocelyne",
+      "nb": "Manon",
+      "pts1": "121",
+      "pts2": "100",
+      "nc": "Normand",
+      "nd": "Josée",
+      "numero": 26
+    },
+    {
+      "na": "Line",
+      "nb": "Marc-André",
+      "pts1": "121",
+      "pts2": "118",
+      "nc": "René",
+      "nd": "Sylvie",
+      "numero": 27
+    },
+    {
+      "na": "Louise",
+      "nb": "Charles",
+      "pts1": "90",
+      "pts2": "121",
+      "nc": "Frank",
+      "nd": "Fernand",
+      "numero": 28
+    },
+    {
+      "na": "Marlène",
+      "nb": "Line",
+      "pts1": "94",
+      "pts2": "121",
+      "nc": "Sylvie",
+      "nd": "Marc-André",
+      "numero": 29
+    },
+    {
+      "na": "René",
+      "nb": "Jocelyne",
+      "pts1": "102",
+      "pts2": "121",
+      "nc": "Normand",
+      "nd": "Manon",
+      "numero": 30
+    }
+  ]
+}
